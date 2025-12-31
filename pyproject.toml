@@ -1,0 +1,37 @@
+[project]
+name = "session-17"
+version = "0.1.0"
+description = "Deep Reinforcement Learning: TD3 (Twin-Delayed DDPG) and DQN for autonomous navigation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.0.0",
+    "numpy>=1.24.0",
+    "PyQt6>=6.4.0",
+    "ipykernel>=6.0.0",
+    "matplotlib>=3.10.8",
+    "gym>=0.26.2",
+]
+
+[project.optional-dependencies]
+notebook = [
+    "matplotlib>=3.7.0",
+    "gymnasium>=0.29.0",
+    "jupyter>=1.0.0",
+    "ipython>=8.0.0",
+]
+pybullet-full = [
+    "pybullet>=3.2.0",
+    "pybullet-envs-gymnasium>=0.0.2",
+]
+dev = [
+    "jupyter>=1.0.0",
+    "ipython>=8.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["citymap", "citymap_assignment", "main"]
